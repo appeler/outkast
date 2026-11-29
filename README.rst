@@ -7,6 +7,8 @@ Outkast: disclosure-limited SECC composition lookup
    :target: https://pypi.org/project/outkast/
 .. image:: https://img.shields.io/badge/docs-github.io-blue
    :target: https://appeler.github.io/outkast/
+.. image:: https://static.pepy.tech/badge/outkast
+   :target: https://pepy.tech/projects/outkast
 
 Outkast returns descriptive counts and proportions for surname groups in a
 filtered extract of India's 2011 Socio-Economic and Caste Census (SECC). It is a
