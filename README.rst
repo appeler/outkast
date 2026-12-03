@@ -140,3 +140,8 @@ License
 
 Outkast is released under the `MIT License
 <https://opensource.org/licenses/MIT>`__.
+
+Related repositories
+--------------------
+
+`Related appeler projects <https://github.com/appeler/outkast/blob/master/RELATED.md>`__.
