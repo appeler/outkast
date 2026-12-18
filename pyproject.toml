@@ -5,7 +5,7 @@ build-backend = "uv_build"
 [project]
 name = "outkast"
 version = "2.0.1"
-description = "Look up disclosure-limited SECC surname-group composition"
+description = "Look up SC, ST and other caste-group shares for Indian surnames from the 2011 SECC, with disclosure limits"
 readme = "README.rst"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -22,6 +22,8 @@ classifiers = [
     "Topic :: Scientific/Engineering :: Information Analysis",
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Topic :: Utilities",
+    "Intended Audience :: Science/Research",
+    "Topic :: Sociology",
 ]
 requires-python = ">=3.13"
 dependencies = [
@@ -36,6 +38,8 @@ dependencies = [
 Homepage = "https://github.com/appeler/outkast"
 Repository = "https://github.com/appeler/outkast"
 Issues = "https://github.com/appeler/outkast/issues"
+Documentation = "https://appeler.github.io/outkast/"
+Changelog = "https://github.com/appeler/outkast/blob/master/CHANGELOG.md"
 
 [project.scripts]
 outkast-secc-lookup = "outkast.secc_composition:main"
