@@ -62,12 +62,12 @@ allow-init-docstring = true
 exclude = '\.venv|tests|docs'
 
 [dependency-groups]
-dev = ["pytest>=7.0", "pytest-cov>=4.0", "ruff>=0.16.3", "pre-commit>=4.6.2", "pyright>=1.1.390", "pydoclint>=0.5"]
+dev = ["pytest>=7.0", "pytest-cov>=4.0", "ruff>=0.17.7", "pre-commit>=4.6.2", "pyright>=1.1.390", "pydoclint>=0.5"]
 test = ["pytest>=7.0", "pytest-cov>=4.0"]
 docs = [
     "sphinx>=7.0",
     "furo>=2024.1.29",
-    "sphinx-autodoc-typehints>=1.25",
+    "sphinx-autodoc-typehints>=3.17.10",
     "sphinx-copybutton>=0.5",
     "myst-parser>=2.0",
     "py-canon @ git+https://github.com/gojiplus/py-canon@v1",
