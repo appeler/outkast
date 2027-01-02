@@ -132,7 +132,7 @@ def _normalize_surname(value: object) -> tuple[str | None, str | None]:
     try:
         if bool(pd.isna(value)):
             return None, "missing_name"
-    except (TypeError, ValueError):
+    except TypeError, ValueError:
         return None, "out_of_vocabulary"
     if not isinstance(value, str):
         return None, "out_of_vocabulary"
